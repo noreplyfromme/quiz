@@ -1,0 +1,602 @@
+[
+    {
+        "category_id": 3,
+        "question_text": "Who was the first US President?",
+        "option_a": "Lincoln",
+        "option_b": "Washington",
+        "option_c": "Jefferson",
+        "option_d": "Adams",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which civilization built the pyramids?",
+        "option_a": "Roman",
+        "option_b": "Greek",
+        "option_c": "Egyptian",
+        "option_d": "Mayan",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Where did the Olympics begin?",
+        "option_a": "Rome",
+        "option_b": "Greece",
+        "option_c": "Paris",
+        "option_d": "London",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who discovered America in 1492?",
+        "option_a": "Columbus",
+        "option_b": "Magellan",
+        "option_c": "Cook",
+        "option_d": "Drake",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was Julius Caesar?",
+        "option_a": "Greek King",
+        "option_b": "Roman Leader",
+        "option_c": "Egyptian Pharaoh",
+        "option_d": "Viking",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which country has a Queen?",
+        "option_a": "USA",
+        "option_b": "France",
+        "option_c": "UK",
+        "option_d": "Germany",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "What was the Titanic?",
+        "option_a": "Plane",
+        "option_b": "Ship",
+        "option_c": "Train",
+        "option_d": "Car",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who built the Great Wall?",
+        "option_a": "Japan",
+        "option_b": "China",
+        "option_c": "India",
+        "option_d": "Korea",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who wrote Romeo and Juliet?",
+        "option_a": "Dickens",
+        "option_b": "Shakespeare",
+        "option_c": "Twain",
+        "option_d": "Austen",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "What war had Nazis?",
+        "option_a": "WWI",
+        "option_b": "WWII",
+        "option_c": "Civil War",
+        "option_d": "Cold War",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was a famous Egyptian Queen?",
+        "option_a": "Victoria",
+        "option_b": "Elizabeth",
+        "option_c": "Cleopatra",
+        "option_d": "Mary",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which empire used gladiators?",
+        "option_a": "Greek",
+        "option_b": "Roman",
+        "option_c": "Persian",
+        "option_d": "Ottoman",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Where is the Eiffel Tower?",
+        "option_a": "London",
+        "option_b": "Berlin",
+        "option_c": "Paris",
+        "option_d": "Rome",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who invented the lightbulb?",
+        "option_a": "Tesla",
+        "option_b": "Edison",
+        "option_c": "Bell",
+        "option_d": "Ford",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "What ancient city was destroyed by a volcano?",
+        "option_a": "Rome",
+        "option_b": "Pompeii",
+        "option_c": "Athens",
+        "option_d": "Sparta",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the first man on the moon?",
+        "option_a": "Gagarin",
+        "option_b": "Armstrong",
+        "option_c": "Aldrin",
+        "option_d": "Collins",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Statue of Liberty is in?",
+        "option_a": "Boston",
+        "option_b": "DC",
+        "option_c": "New York",
+        "option_d": "Chicago",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which country was the Aztec empire in?",
+        "option_a": "Peru",
+        "option_b": "Brazil",
+        "option_c": "Mexico",
+        "option_d": "Chile",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who painted the Mona Lisa?",
+        "option_a": "Picasso",
+        "option_b": "Da Vinci",
+        "option_c": "Van Gogh",
+        "option_d": "Monet",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Viking age was in?",
+        "option_a": "Asia",
+        "option_b": "Africa",
+        "option_c": "Europe",
+        "option_d": "America",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 3,
+        "question_text": "When did WWI start?",
+        "option_a": "1912",
+        "option_b": "1914",
+        "option_c": "1916",
+        "option_d": "1918",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the first female Prime Minister of UK?",
+        "option_a": "May",
+        "option_b": "Thatcher",
+        "option_c": "Truss",
+        "option_d": "Merkel",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which year did the Berlin Wall fall?",
+        "option_a": "1987",
+        "option_b": "1988",
+        "option_c": "1989",
+        "option_d": "1990",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the Sun King?",
+        "option_a": "Louis XIV",
+        "option_b": "Henry VIII",
+        "option_c": "George III",
+        "option_d": "Charles I",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Where was Napoleon defeated?",
+        "option_a": "Waterloo",
+        "option_b": "Austerlitz",
+        "option_c": "Trafalgar",
+        "option_d": "Borodino",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who invented the telephone?",
+        "option_a": "Edison",
+        "option_b": "Bell",
+        "option_c": "Marconi",
+        "option_d": "Tesla",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which civilization invented paper?",
+        "option_a": "Egyptian",
+        "option_b": "Greek",
+        "option_c": "Chinese",
+        "option_d": "Roman",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Effect of the Black Death?",
+        "option_a": "Population Boom",
+        "option_b": "Depopulation",
+        "option_c": "New Lands",
+        "option_d": "Keep Peace",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the first Roman Emperor?",
+        "option_a": "Caesar",
+        "option_b": "Augustus",
+        "option_c": "Nero",
+        "option_d": "Caligula",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "When was the Declaration of Independence signed?",
+        "option_a": "1770",
+        "option_b": "1776",
+        "option_c": "1780",
+        "option_d": "1789",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who led the Mongol Empire?",
+        "option_a": "Attila",
+        "option_b": "Genghis Khan",
+        "option_c": "Kublai Khan",
+        "option_d": "Tamerlane",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which war happened in 1861-1865?",
+        "option_a": "WWI",
+        "option_b": "US Civil War",
+        "option_c": "Vietnam War",
+        "option_d": "Korean War",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the 'Maid of Orleans'?",
+        "option_a": "Mary",
+        "option_b": "Joan of Arc",
+        "option_c": "Elizabeth",
+        "option_d": "Anne",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Renaissance began in?",
+        "option_a": "France",
+        "option_b": "England",
+        "option_c": "Italy",
+        "option_d": "Spain",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who wrote The Communist Manifesto?",
+        "option_a": "Lenin",
+        "option_b": "Marx",
+        "option_c": "Stalin",
+        "option_d": "Trotsky",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which ship carried the Pilgrims?",
+        "option_a": "Santa Maria",
+        "option_b": "Mayflower",
+        "option_c": "Beagle",
+        "option_d": "Endeavour",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who discovered Penicillin?",
+        "option_a": "Fleming",
+        "option_b": "Curie",
+        "option_c": "Pasteur",
+        "option_d": "Salk",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Cold War was between?",
+        "option_a": "USA & UK",
+        "option_b": "USA & USSR",
+        "option_c": "UK & France",
+        "option_d": "China & Japan",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the first man in space?",
+        "option_a": "Armstrong",
+        "option_b": "Gagarin",
+        "option_c": "Glenn",
+        "option_d": "Shepard",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "What year did the Titanic sink?",
+        "option_a": "1910",
+        "option_b": "1912",
+        "option_c": "1914",
+        "option_d": "1916",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Date of the Battle of Hastings?",
+        "option_a": "1066",
+        "option_b": "1215",
+        "option_c": "1415",
+        "option_d": "1485",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the last Tsar of Russia?",
+        "option_a": "Peter",
+        "option_b": "Alexander",
+        "option_c": "Nicholas II",
+        "option_d": "Ivan",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Which treaty ended WWI?",
+        "option_a": "Paris",
+        "option_b": "Versailles",
+        "option_c": "London",
+        "option_d": "Vienna",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who founded the Ottoman Empire?",
+        "option_a": "Osman I",
+        "option_b": "Suleiman",
+        "option_c": "Mehmed",
+        "option_d": "Selim",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Year of the French Revolution?",
+        "option_a": "1776",
+        "option_b": "1789",
+        "option_c": "1815",
+        "option_d": "1848",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the longest serving British monarch?",
+        "option_a": "Victoria",
+        "option_b": "Elizabeth II",
+        "option_c": "George III",
+        "option_d": "Henry VIII",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "In which year was the UN founded?",
+        "option_a": "1942",
+        "option_b": "1945",
+        "option_c": "1948",
+        "option_d": "1950",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was Aztec Emperor when Cortes arrived?",
+        "option_a": "Montezuma II",
+        "option_b": "Atahualpa",
+        "option_c": "Pachacuti",
+        "option_d": "Cuahtemoc",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who discovered the circulation of blood?",
+        "option_a": "Harvey",
+        "option_b": "Vesalius",
+        "option_c": "Galen",
+        "option_d": "Hippocrates",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Magna Carta was signed in?",
+        "option_a": "1066",
+        "option_b": "1215",
+        "option_c": "1485",
+        "option_d": "1688",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "War of the Roses was between?",
+        "option_a": "York & Lancaster",
+        "option_b": "England & France",
+        "option_c": "Spain & Portugal",
+        "option_d": "Rome & Carthage",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the first female Nobel winner?",
+        "option_a": "Curie",
+        "option_b": "Keller",
+        "option_c": "Nightingale",
+        "option_d": "Parks",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Great Fire of London was in?",
+        "option_a": "1660",
+        "option_b": "1666",
+        "option_c": "1688",
+        "option_d": "1700",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who was the 'Iron Chancellor'?",
+        "option_a": "Hitler",
+        "option_b": "Bismarck",
+        "option_c": "Kaiser",
+        "option_d": "Metternich",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "When did the Soviet Union dissolve?",
+        "option_a": "1989",
+        "option_b": "1990",
+        "option_c": "1991",
+        "option_d": "1993",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who painted the Sistine Chapel ceiling?",
+        "option_a": "Da Vinci",
+        "option_b": "Raphael",
+        "option_c": "Michelangelo",
+        "option_d": "Donatello",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The Battle of Stalingrad was in?",
+        "option_a": "WWI",
+        "option_b": "WWII",
+        "option_c": "Civil War",
+        "option_d": "Crimean War",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "Who wrote 'The Prince'?",
+        "option_a": "Dante",
+        "option_b": "Machiavelli",
+        "option_c": "Petrarch",
+        "option_d": "Boccaccio",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "The printing press was invented by?",
+        "option_a": "Gutenberg",
+        "option_b": "Caxton",
+        "option_c": "Franklin",
+        "option_d": "Edison",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 3,
+        "question_text": "What year did man land on moon?",
+        "option_a": "1965",
+        "option_b": "1967",
+        "option_c": "1969",
+        "option_d": "1971",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    }
+]

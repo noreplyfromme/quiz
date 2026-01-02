@@ -1,0 +1,602 @@
+[
+    {
+        "category_id": 2,
+        "question_text": "What is H2O?",
+        "option_a": "Water",
+        "option_b": "Oxygen",
+        "option_c": "Gold",
+        "option_d": "Salt",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which planet is known as the Red Planet?",
+        "option_a": "Venus",
+        "option_b": "Mars",
+        "option_c": "Jupiter",
+        "option_d": "Saturn",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What do bees collect?",
+        "option_a": "Water",
+        "option_b": "Nectar",
+        "option_c": "Milk",
+        "option_d": "Blood",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the boiling point of water?",
+        "option_a": "50C",
+        "option_b": "80C",
+        "option_c": "100C",
+        "option_d": "200C",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which animal is the fastest land animal?",
+        "option_a": "Lion",
+        "option_b": "Cheetah",
+        "option_c": "Horse",
+        "option_d": "Eagle",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What gas do we breathe in?",
+        "option_a": "Oxygen",
+        "option_b": "Helium",
+        "option_c": "Carbon",
+        "option_d": "Nitrogen",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "How many legs does a spider have?",
+        "option_a": "6",
+        "option_b": "8",
+        "option_c": "10",
+        "option_d": "12",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the center of an atom called?",
+        "option_a": "Proton",
+        "option_b": "Electron",
+        "option_c": "Nucleus",
+        "option_d": "Neutron",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What planet do we live on?",
+        "option_a": "Mars",
+        "option_b": "Earth",
+        "option_c": "Venus",
+        "option_d": "Moon",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What color is chlorophyll?",
+        "option_a": "Red",
+        "option_b": "Blue",
+        "option_c": "Green",
+        "option_d": "Yellow",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which organ pumps blood?",
+        "option_a": "Brain",
+        "option_b": "Lungs",
+        "option_c": "Heart",
+        "option_d": "Liver",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the largest mammal?",
+        "option_a": "Elephant",
+        "option_b": "Blue Whale",
+        "option_c": "Giraffe",
+        "option_d": "Hippo",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Do plants need sunlight?",
+        "option_a": "Yes",
+        "option_b": "No",
+        "option_c": "Sometimes",
+        "option_d": "Never",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What turns into a butterfly?",
+        "option_a": "Ant",
+        "option_b": "Caterpillar",
+        "option_c": "Worm",
+        "option_d": "Fly",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Is the sun a planet or star?",
+        "option_a": "Planet",
+        "option_b": "Star",
+        "option_c": "Moon",
+        "option_d": "Comet",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What comes from clouds?",
+        "option_a": "Smoke",
+        "option_b": "Rain",
+        "option_c": "Sand",
+        "option_d": "Fire",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What melts when hot?",
+        "option_a": "Wood",
+        "option_b": "Ice",
+        "option_c": "Rock",
+        "option_d": "Clay",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which bird cannot fly?",
+        "option_a": "Sparrow",
+        "option_b": "Crow",
+        "option_c": "Penguin",
+        "option_d": "Eagle",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What has a shell?",
+        "option_a": "Cat",
+        "option_b": "Dog",
+        "option_c": "Turtle",
+        "option_d": "Fish",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "How many teeth does an adult human have?",
+        "option_a": "20",
+        "option_b": "28",
+        "option_c": "32",
+        "option_d": "36",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What covers most of the Earth?",
+        "option_a": "Land",
+        "option_b": "Water",
+        "option_c": "Ice",
+        "option_d": "Sand",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the hardest mineral?",
+        "option_a": "Gold",
+        "option_b": "Iron",
+        "option_c": "Diamond",
+        "option_d": "Silver",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What part of the plant conducts photosynthesis?",
+        "option_a": "Root",
+        "option_b": "Stem",
+        "option_c": "Leaf",
+        "option_d": "Flower",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What force keeps us on Earth?",
+        "option_a": "Magnetism",
+        "option_b": "Friction",
+        "option_c": "Gravity",
+        "option_d": "Inertia",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which gas is most abundant in air?",
+        "option_a": "Oxygen",
+        "option_b": "Nitrogen",
+        "option_c": "Carbon Dioxide",
+        "option_d": "Helium",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the symbol for Gold?",
+        "option_a": "Au",
+        "option_b": "Ag",
+        "option_c": "Fe",
+        "option_d": "Cu",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "How many bones in the human body?",
+        "option_a": "200",
+        "option_b": "206",
+        "option_c": "212",
+        "option_d": "220",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the largest organ?",
+        "option_a": "Liver",
+        "option_b": "Heart",
+        "option_c": "Skin",
+        "option_d": "Lungs",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which planet has rings?",
+        "option_a": "Mars",
+        "option_b": "Venus",
+        "option_c": "Saturn",
+        "option_d": "Mercury",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is a baby frog called?",
+        "option_a": "Fry",
+        "option_b": "Tadpole",
+        "option_c": "Cub",
+        "option_d": "Pup",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What powers the sun?",
+        "option_a": "Fire",
+        "option_b": "Fusion",
+        "option_c": "Fission",
+        "option_d": "Gas",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What blood type is universal donor?",
+        "option_a": "A",
+        "option_b": "B",
+        "option_c": "AB",
+        "option_d": "O",
+        "correct_answer": "D",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Who developed the theory of relativity?",
+        "option_a": "Newton",
+        "option_b": "Einstein",
+        "option_c": "Tesla",
+        "option_d": "Darwin",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the main gas in the sun?",
+        "option_a": "Helium",
+        "option_b": "Oxygen",
+        "option_c": "Hydrogen",
+        "option_d": "Nitrogen",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which animal produces milk?",
+        "option_a": "Snake",
+        "option_b": "Cow",
+        "option_c": "Eagle",
+        "option_d": "Frog",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which planet is closest to Sun?",
+        "option_a": "Venus",
+        "option_b": "Earth",
+        "option_c": "Mercury",
+        "option_d": "Mars",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What does DNA stand for?",
+        "option_a": "Deoxyribonucleic Acid",
+        "option_b": "Dual Nitrogen Acid",
+        "option_c": "Direct Nuclear Acid",
+        "option_d": "Don't Know",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the PH of water?",
+        "option_a": "5",
+        "option_b": "7",
+        "option_c": "9",
+        "option_d": "11",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "How many hearts does an octopus have?",
+        "option_a": "1",
+        "option_b": "2",
+        "option_c": "3",
+        "option_d": "4",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which element matches symbol 'Fe'?",
+        "option_a": "Lead",
+        "option_b": "Iron",
+        "option_c": "Gold",
+        "option_d": "Silver",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Who discovered Penicillin?",
+        "option_a": "Curie",
+        "option_b": "Fleming",
+        "option_c": "Pasteur",
+        "option_d": "Darwin",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the speed of sound called?",
+        "option_a": "Mach 1",
+        "option_b": "Light Speed",
+        "option_c": "Warp",
+        "option_d": "Sonic",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the most abundant metal in Earth's crust?",
+        "option_a": "Iron",
+        "option_b": "Aluminum",
+        "option_c": "Copper",
+        "option_d": "Gold",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What particle has negative charge?",
+        "option_a": "Proton",
+        "option_b": "Neutron",
+        "option_c": "Electron",
+        "option_d": "Photon",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which planet rotates on its side?",
+        "option_a": "Mars",
+        "option_b": "Venus",
+        "option_c": "Uranus",
+        "option_d": "Neptune",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the largest bone in the body?",
+        "option_a": "Femur",
+        "option_b": "Tibia",
+        "option_c": "Skull",
+        "option_d": "Rib",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the chemical formula for table salt?",
+        "option_a": "KCl",
+        "option_b": "NaCl",
+        "option_c": "HCl",
+        "option_d": "NaF",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "How many chromosomes do humans have?",
+        "option_a": "23",
+        "option_b": "46",
+        "option_c": "48",
+        "option_d": "42",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Who proposed the law of gravity?",
+        "option_a": "Einstein",
+        "option_b": "Galileo",
+        "option_c": "Newton",
+        "option_d": "Tesla",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which noble gas is used in light bulbs?",
+        "option_a": "Helium",
+        "option_b": "Neon",
+        "option_c": "Argon",
+        "option_d": "Xenon",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the study of fungi called?",
+        "option_a": "Botany",
+        "option_b": "Mycology",
+        "option_c": "Zoology",
+        "option_d": "Virology",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the main component of natural gas?",
+        "option_a": "Propane",
+        "option_b": "Methane",
+        "option_c": "Butane",
+        "option_d": "Ethanol",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which planet is the hottest?",
+        "option_a": "Mercury",
+        "option_b": "Mars",
+        "option_c": "Venus",
+        "option_d": "Jupiter",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What organ produces insulin?",
+        "option_a": "Liver",
+        "option_b": "Kidney",
+        "option_c": "Pancreas",
+        "option_d": "Stomach",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the heaviest naturally occurring element?",
+        "option_a": "Lead",
+        "option_b": "Uranium",
+        "option_c": "Gold",
+        "option_d": "Plutonium",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What keeps the nucleus of an atom together?",
+        "option_a": "Gravity",
+        "option_b": "Strong Force",
+        "option_c": "Electromagnetism",
+        "option_d": "Weak Force",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Which vitamin comes from sunlight?",
+        "option_a": "A",
+        "option_b": "C",
+        "option_c": "D",
+        "option_d": "E",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is the unit of resistance?",
+        "option_a": "Volt",
+        "option_b": "Ampere",
+        "option_c": "Ohm",
+        "option_d": "Watt",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "Who is known as the father of genetics?",
+        "option_a": "Darwin",
+        "option_b": "Mendel",
+        "option_c": "Watson",
+        "option_d": "Crick",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 2,
+        "question_text": "What is absolute zero in Celsius?",
+        "option_a": "0",
+        "option_b": "-100",
+        "option_c": "-273.15",
+        "option_d": "-212",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    }
+]

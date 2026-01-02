@@ -1,0 +1,155 @@
+[
+    {
+        "question_text": "What is the national weapon of Nepal?",
+        "option_a": "Khukuri",
+        "option_b": "Sword",
+        "option_c": "Trishul",
+        "option_d": "Bow",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "What is the staple food of Nepal?",
+        "option_a": "Dal Bhat",
+        "option_b": "Momo",
+        "option_c": "Chowmein",
+        "option_d": "Thukpa",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which festival is known as the 'Festival of Colours'?",
+        "option_a": "Holi",
+        "option_b": "Tihar",
+        "option_c": "Dashain",
+        "option_d": "Chhath",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "What is the national color of Nepal?",
+        "option_a": "Crimson Red",
+        "option_b": "Blue",
+        "option_c": "Green",
+        "option_d": "Saffron",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which god is worshipped as 'Bhairav'?",
+        "option_a": "Shiva",
+        "option_b": "Vishnu",
+        "option_c": "Brahma",
+        "option_d": "Indra",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Where is the temple of Pashupatinath located?",
+        "option_a": "Kathmandu",
+        "option_b": "Lalitpur",
+        "option_c": "Bhaktapur",
+        "option_d": "Pokhara",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which is the biggest stupa in Nepal?",
+        "option_a": "Boudhanath",
+        "option_b": "Swayambhunath",
+        "option_c": "Lumbini",
+        "option_d": "Namobuddha",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the Nepali name for Mt. Everest?",
+        "option_a": "Sagarmatha",
+        "option_b": "Chomolungma",
+        "option_c": "Deodunga",
+        "option_d": "Kailash",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which dance is related to the Gurung community?",
+        "option_a": "Sorathi",
+        "option_b": "Deuda",
+        "option_c": "Sakaya",
+        "option_d": "Dhan Naach",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which festival is celebrated by the Tharu community?",
+        "option_a": "Maghi",
+        "option_b": "Lhosar",
+        "option_c": "Udhauli",
+        "option_d": "Gaura",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is 'Gundruk'?",
+        "option_a": "Fermented Leafy Green",
+        "option_b": "Meat Dish",
+        "option_c": "Sweet",
+        "option_d": "Drink",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Who is the 'Adikavi' of Nepal?",
+        "option_a": "Bhanubhakta Acharya",
+        "option_b": "Laxmi Prasad Devkota",
+        "option_c": "Motiram Bhatta",
+        "option_d": "Lekhnath Paudyal",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the currency code of Nepal?",
+        "option_a": "NPR",
+        "option_b": "NPL",
+        "option_c": "NEP",
+        "option_d": "RS",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which city is known as the 'City of Temples'?",
+        "option_a": "Kathmandu",
+        "option_b": "Bhaktapur",
+        "option_c": "Patan",
+        "option_d": "Janakpur",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Who is the 'Mahakavi' of Nepal?",
+        "option_a": "Laxmi Prasad Devkota",
+        "option_b": "Bhanubhakta",
+        "option_c": "Siddhicharan Shrestha",
+        "option_d": "Madhav Ghimire",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the longest highway in Nepal?",
+        "option_a": "Mahendra Highway",
+        "option_b": "Prithvi Highway",
+        "option_c": "Tribhuvan Highway",
+        "option_d": "Hulaki Highway",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which river is known as 'Sorrow of Bihar'?",
+        "option_a": "Koshi",
+        "option_b": "Gandaki",
+        "option_c": "Mechi",
+        "option_d": "Mahakali",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    }
+]

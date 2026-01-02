@@ -1,0 +1,602 @@
+[
+    {
+        "category_id": 4,
+        "question_text": "Which continent is Egypt in?",
+        "option_a": "Asia",
+        "option_b": "Europe",
+        "option_c": "Africa",
+        "option_d": "America",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of USA?",
+        "option_a": "NY",
+        "option_b": "LA",
+        "option_c": "Chicago",
+        "option_d": "Washington DC",
+        "correct_answer": "D",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Largest ocean?",
+        "option_a": "Atlantic",
+        "option_b": "Indian",
+        "option_c": "Pacific",
+        "option_d": "Arctic",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Country with most people?",
+        "option_a": "USA",
+        "option_b": "India",
+        "option_c": "Russia",
+        "option_d": "China",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of France?",
+        "option_a": "Rome",
+        "option_b": "Madrid",
+        "option_c": "Berlin",
+        "option_d": "Paris",
+        "correct_answer": "D",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Where is the Amazon Rainforest?",
+        "option_a": "Brazil",
+        "option_b": "Canada",
+        "option_c": "Kenya",
+        "option_d": "China",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Shape of the Earth?",
+        "option_a": "Flat",
+        "option_b": "Square",
+        "option_c": "Sphere",
+        "option_d": "Pyramid",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Number of continents?",
+        "option_a": "5",
+        "option_b": "6",
+        "option_c": "7",
+        "option_d": "8",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Japan?",
+        "option_a": "Kyoto",
+        "option_b": "Osaka",
+        "option_c": "Tokyo",
+        "option_d": "Seoul",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which is an island nation?",
+        "option_a": "France",
+        "option_b": "UK",
+        "option_c": "Germany",
+        "option_d": "Poland",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Largest country by area?",
+        "option_a": "USA",
+        "option_b": "Canada",
+        "option_c": "China",
+        "option_d": "Russia",
+        "correct_answer": "D",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Where are Kangaroos from?",
+        "option_a": "Africa",
+        "option_b": "Asia",
+        "option_c": "Australia",
+        "option_d": "Europe",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Coldest continent?",
+        "option_a": "Asia",
+        "option_b": "Europe",
+        "option_c": "Antarctica",
+        "option_d": "America",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Italy?",
+        "option_a": "Paris",
+        "option_b": "Rome",
+        "option_c": "Milan",
+        "option_d": "Venice",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Where is the Sahara Desert?",
+        "option_a": "Asia",
+        "option_b": "Africa",
+        "option_c": "America",
+        "option_d": "Australia",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Longest river in Africa?",
+        "option_a": "Amazon",
+        "option_b": "Nile",
+        "option_c": "Yangtze",
+        "option_d": "Congo",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which country is a boot shape?",
+        "option_a": "Spain",
+        "option_b": "Italy",
+        "option_c": "Greece",
+        "option_d": "Turkey",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of China?",
+        "option_a": "Shanghai",
+        "option_b": "Beijing",
+        "option_c": "Hong Kong",
+        "option_d": "Taipei",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which state is an island?",
+        "option_a": "Texas",
+        "option_b": "Florida",
+        "option_c": "Hawaii",
+        "option_d": "Alaska",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Ocean between USA and Europe?",
+        "option_a": "Pacific",
+        "option_b": "Indian",
+        "option_c": "Atlantic",
+        "option_d": "Arctic",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Germany?",
+        "option_a": "Munich",
+        "option_b": "Hamburg",
+        "option_c": "Berlin",
+        "option_d": "Frankfurt",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which mountain is tallest?",
+        "option_a": "K2",
+        "option_b": "Everest",
+        "option_c": "Fuji",
+        "option_d": "Kilimanjaro",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Smallest country?",
+        "option_a": "Monaco",
+        "option_b": "Vatican City",
+        "option_c": "Malta",
+        "option_d": "Nauru",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Australia?",
+        "option_a": "Sydney",
+        "option_b": "Melbourne",
+        "option_c": "Canberra",
+        "option_d": "Perth",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which river flows through London?",
+        "option_a": "Seine",
+        "option_b": "Thames",
+        "option_c": "Danube",
+        "option_d": "Rhine",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Country with most lakes?",
+        "option_a": "USA",
+        "option_b": "Canada",
+        "option_c": "Brazil",
+        "option_d": "Russia",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Spain?",
+        "option_a": "Barcelona",
+        "option_b": "Madrid",
+        "option_c": "Seville",
+        "option_d": "Valencia",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Where is Mount Fuji?",
+        "option_a": "China",
+        "option_b": "Korea",
+        "option_c": "Japan",
+        "option_d": "Vietnam",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Largest desert in world?",
+        "option_a": "Sahara",
+        "option_b": "Gobi",
+        "option_c": "Antarctic",
+        "option_d": "Arabian",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Canada?",
+        "option_a": "Toronto",
+        "option_b": "Vancouver",
+        "option_c": "Ottawa",
+        "option_d": "Montreal",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which country is in two continents?",
+        "option_a": "Russia",
+        "option_b": "Turkey",
+        "option_c": "Egypt",
+        "option_d": "All of them",
+        "correct_answer": "D",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Brazil?",
+        "option_a": "Rio",
+        "option_b": "Sao Paulo",
+        "option_c": "Brasilia",
+        "option_d": "Salvador",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which country has a maple leaf flag?",
+        "option_a": "USA",
+        "option_b": "UK",
+        "option_c": "Canada",
+        "option_d": "France",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Where is the Taj Mahal?",
+        "option_a": "India",
+        "option_b": "Pakistan",
+        "option_c": "Iran",
+        "option_d": "Iraq",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Russia?",
+        "option_a": "St Petersburg",
+        "option_b": "Moscow",
+        "option_c": "Kiev",
+        "option_d": "Minsk",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which US state is largest?",
+        "option_a": "Texas",
+        "option_b": "California",
+        "option_c": "Alaska",
+        "option_d": "Florida",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Longest river in USA?",
+        "option_a": "Mississippi",
+        "option_b": "Missouri",
+        "option_c": "Colorado",
+        "option_d": "Yukon",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of India?",
+        "option_a": "Mumbai",
+        "option_b": "Kolkata",
+        "option_c": "New Delhi",
+        "option_d": "Chennai",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which country is famous for chocolate?",
+        "option_a": "Italy",
+        "option_b": "Belgium",
+        "option_c": "Spain",
+        "option_d": "Portugal",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Canal separating Americas?",
+        "option_a": "Suez",
+        "option_b": "Panama",
+        "option_c": "Erie",
+        "option_d": "Kiel",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Iceland?",
+        "option_a": "Oslo",
+        "option_b": "Reykjavik",
+        "option_c": "Helsinki",
+        "option_d": "Stockholm",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which African country was never colonized?",
+        "option_a": "Kenya",
+        "option_b": "Ethiopia",
+        "option_c": "Nigeria",
+        "option_d": "Egypt",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Turkey?",
+        "option_a": "Istanbul",
+        "option_b": "Ankara",
+        "option_c": "Izmir",
+        "option_d": "Bursa",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Deepest point in ocean?",
+        "option_a": "Tonga Trench",
+        "option_b": "Mariana Trench",
+        "option_c": "Java Trench",
+        "option_d": "Puerto Rico Trench",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of New Zealand?",
+        "option_a": "Auckland",
+        "option_b": "Wellington",
+        "option_c": "Christchurch",
+        "option_d": "Hamilton",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which country has the most islands?",
+        "option_a": "Philippines",
+        "option_b": "Indonesia",
+        "option_c": "Sweden",
+        "option_d": "Canada",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "What is the capital of Vietnam?",
+        "option_a": "Ho Chi Minh",
+        "option_b": "Hanoi",
+        "option_c": "Da Nang",
+        "option_d": "Hue",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which country lies on the Equator?",
+        "option_a": "Mexico",
+        "option_b": "Ecuador",
+        "option_c": "Chile",
+        "option_d": "Argentina",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Switzerland?",
+        "option_a": "Zurich",
+        "option_b": "Geneva",
+        "option_c": "Bern",
+        "option_d": "Basel",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which desert is in Chile?",
+        "option_a": "Gobi",
+        "option_b": "Atacama",
+        "option_c": "Sahara",
+        "option_d": "Kalahari",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of South Africa?",
+        "option_a": "Cape Town",
+        "option_b": "Pretoria",
+        "option_c": "Bloemfontein",
+        "option_d": "All three",
+        "correct_answer": "D",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Highest waterfall?",
+        "option_a": "Niagara",
+        "option_b": "Angel",
+        "option_c": "Victoria",
+        "option_d": "Iguazu",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Thailand?",
+        "option_a": "Phuket",
+        "option_b": "Bangkok",
+        "option_c": "Chiang Mai",
+        "option_d": "Pattaya",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Which sea has no coast?",
+        "option_a": "Red Sea",
+        "option_b": "Sargasso Sea",
+        "option_c": "Dead Sea",
+        "option_d": "Black Sea",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Argentina?",
+        "option_a": "Santiago",
+        "option_b": "Buenos Aires",
+        "option_c": "Lima",
+        "option_d": "Bogota",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Country known as Land of Thousand Lakes?",
+        "option_a": "Sweden",
+        "option_b": "Norway",
+        "option_c": "Finland",
+        "option_d": "Canada",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Ukraine?",
+        "option_a": "Lviv",
+        "option_b": "Kiev",
+        "option_c": "Odessa",
+        "option_d": "Kharkiv",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Strait separating Asia and America?",
+        "option_a": "Bering",
+        "option_b": "Gibraltar",
+        "option_c": "Malacca",
+        "option_d": "Hormuz",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Capital of Portugal?",
+        "option_a": "Porto",
+        "option_b": "Lisbon",
+        "option_c": "Faro",
+        "option_d": "Braga",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "category_id": 4,
+        "question_text": "Largest island in Mediterranean?",
+        "option_a": "Corsica",
+        "option_b": "Sardinia",
+        "option_c": "Sicily",
+        "option_d": "Crete",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    }
+]

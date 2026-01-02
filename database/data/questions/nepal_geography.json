@@ -1,0 +1,236 @@
+[
+    {
+        "question_text": "What is the total area of Nepal in sq km (new map)?",
+        "option_a": "147,181",
+        "option_b": "147,516",
+        "option_c": "141,181",
+        "option_d": "145,516",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which is the largest province of Nepal by area?",
+        "option_a": "Bagmati",
+        "option_b": "Karnali",
+        "option_c": "Koshi",
+        "option_d": "Lumbini",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which province has the highest population?",
+        "option_a": "Madhesh",
+        "option_b": "Bagmati",
+        "option_c": "Lumbini",
+        "option_d": "Koshi",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "How many landlocked countries are there in the world (Nepal is one)?",
+        "option_a": "44",
+        "option_b": "32",
+        "option_c": "48",
+        "option_d": "25",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "What is the average width of Nepal?",
+        "option_a": "193 km",
+        "option_b": "145 km",
+        "option_c": "241 km",
+        "option_d": "100 km",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which is the deepest lake in Nepal?",
+        "option_a": "Rara",
+        "option_b": "Shey-Phoksundo",
+        "option_c": "Fewa",
+        "option_d": "Tilicho",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which district is known as the 'District of 52 Lakes'?",
+        "option_a": "Rukum",
+        "option_b": "Kaski",
+        "option_c": "Rasuwa",
+        "option_d": "Dolpa",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which river is known as 'Uttar Ganga'?",
+        "option_a": "Sano Bheri",
+        "option_b": "Karnali",
+        "option_c": "Trishuli",
+        "option_d": "Kali Gandaki",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which is the longest glacier in Nepal?",
+        "option_a": "Khumbu",
+        "option_b": "Ngozumpa",
+        "option_c": "Langtang",
+        "option_d": "Imja",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which place receives the highest rainfall?",
+        "option_a": "Pokhara (Lumle)",
+        "option_b": "Kathmandu",
+        "option_c": "Mustang",
+        "option_d": "Illam",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which place receives the lowest rainfall?",
+        "option_a": "Mustang",
+        "option_b": "Manang",
+        "option_c": "Dolpa",
+        "option_d": "Humla",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "How many peaks above 8000m are in Nepal?",
+        "option_a": "8",
+        "option_b": "14",
+        "option_c": "10",
+        "option_d": "6",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which is the highest headquarters of Nepal?",
+        "option_a": "Simikot",
+        "option_b": "Dunai",
+        "option_c": "Gamgadhi",
+        "option_d": "Jomsom",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which district borders the most other districts (9)?",
+        "option_a": "Sindhuli",
+        "option_b": "Makwanpur",
+        "option_c": "Dhading",
+        "option_d": "Kathmandu",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which province has the least number of districts?",
+        "option_a": "Madhesh",
+        "option_b": "Karnali",
+        "option_c": "Sudurpashchim",
+        "option_d": "Gandaki",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "What is the new height of Mt. Everest?",
+        "option_a": "8848m",
+        "option_b": "8848.86m",
+        "option_c": "8850m",
+        "option_d": "8849m",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which river flows from the highest altitude?",
+        "option_a": "Arun",
+        "option_b": "Dudh Koshi",
+        "option_c": "Tamakoshi",
+        "option_d": "Indrawati",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which lake is shaped like a human kidney?",
+        "option_a": "Rara",
+        "option_b": "Shey-Phoksundo",
+        "option_c": "Fewa",
+        "option_d": "Begnas",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which district is known as the 'Desert of Nepal'?",
+        "option_a": "Mustang",
+        "option_b": "Manang",
+        "option_c": "Dolpa",
+        "option_d": "Humla",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which is the largest glacier in Nepal?",
+        "option_a": "Khumbu",
+        "option_b": "Langtang",
+        "option_c": "Ngozumpa",
+        "option_d": "Yalung",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which mountain is known as 'Killer Mountain'?",
+        "option_a": "Annapurna I",
+        "option_b": "Manaslu",
+        "option_c": "Makalu",
+        "option_d": "Kanchenjunga",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the local name of Mt. Everest?",
+        "option_a": "Sagarmatha",
+        "option_b": "Chomolungma",
+        "option_c": "Qomolangma",
+        "option_d": "All of the above",
+        "correct_answer": "D",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which district produces the most Jute?",
+        "option_a": "Morang",
+        "option_b": "Sunsari",
+        "option_c": "Jhapa",
+        "option_d": "Ilam",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which is the easternmost river of Nepal?",
+        "option_a": "Mechi",
+        "option_b": "Koshi",
+        "option_c": "Mahakali",
+        "option_d": "Tamakoshi",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which is the westernmost river of Nepal?",
+        "option_a": "Mechi",
+        "option_b": "Karnali",
+        "option_c": "Mahakali",
+        "option_d": "Seti",
+        "correct_answer": "C",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which city is known as the 'City of Volunteers'?",
+        "option_a": "Kathmandu",
+        "option_b": "Pokhara",
+        "option_c": "Butwal",
+        "option_d": "Dharan",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    }
+]

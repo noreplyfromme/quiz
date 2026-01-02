@@ -1,0 +1,227 @@
+[
+    {
+        "question_text": "What is the national animal of Nepal?",
+        "option_a": "Tiger",
+        "option_b": "Cow",
+        "option_c": "Rhino",
+        "option_d": "Snow Leopard",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "What is the national bird of Nepal?",
+        "option_a": "Spiny Babbler",
+        "option_b": "Danphe (Lophophorus)",
+        "option_c": "Peacock",
+        "option_d": "Eagle",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "What is the national flower of Nepal?",
+        "option_a": "Lotus",
+        "option_b": "Rhododendron",
+        "option_c": "Marigold",
+        "option_d": "Rose",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which is the first national park of Nepal?",
+        "option_a": "Sagarmatha National Park",
+        "option_b": "Chitwan National Park",
+        "option_c": "Bardiya National Park",
+        "option_d": "Langtang National Park",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which bird is found ONLY in Nepal?",
+        "option_a": "Danphe",
+        "option_b": "Spiny Babbler (Kaande Bhyakur)",
+        "option_c": "Great Hornbill",
+        "option_d": "Ibisbill",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "How many rhinos were counted in Nepal in the 2021 census?",
+        "option_a": "645",
+        "option_b": "752",
+        "option_c": "800",
+        "option_d": "600",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which national park is famous for Red Pandas?",
+        "option_a": "Chitwan",
+        "option_b": "Langtang",
+        "option_c": "Rara",
+        "option_d": "Shivapuri",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the status of the Bengal Tiger in Nepal?",
+        "option_a": "Extinct",
+        "option_b": "Endangered",
+        "option_c": "Vulnerable",
+        "option_d": "Least Concern",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which is the largest national park in Nepal?",
+        "option_a": "Shey-Phoksundo National Park",
+        "option_b": "Sagarmatha National Park",
+        "option_c": "Makalu Barun National Park",
+        "option_d": "Chitwan National Park",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which national park is listed as a UNESCO World Heritage Site?",
+        "option_a": "Rara",
+        "option_b": "Khaptad",
+        "option_c": "Sagarmatha",
+        "option_d": "Makalu Barun",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the Nepali name for the Snow Leopard?",
+        "option_a": "Hiu Chituwa",
+        "option_b": "Pahadi Bagh",
+        "option_c": "Ghoral",
+        "option_d": "Hude",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which reserve is famous for wild water buffaloes (Arna)?",
+        "option_a": "Shuklaphanta",
+        "option_b": "Koshi Tappu",
+        "option_c": "Parsa",
+        "option_d": "Dhorpatan",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the only hunting reserve in Nepal?",
+        "option_a": "Dhorpatan Hunting Reserve",
+        "option_b": "Koshi Tappu",
+        "option_c": "Shivapuri",
+        "option_d": "Parsa",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which district is known for the Red Panda?",
+        "option_a": "Ilam",
+        "option_b": "Mustang",
+        "option_c": "Chitwan",
+        "option_d": "Banke",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "How many national parks are there in Nepal (as of 2024)?",
+        "option_a": "10",
+        "option_b": "12",
+        "option_c": "14",
+        "option_d": "9",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which herb is known as 'Yarsagumba'?",
+        "option_a": "Cordyceps sinensis",
+        "option_b": "Aloe Vera",
+        "option_c": "Tulsi",
+        "option_d": "Neem",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which animal is known as the 'Ghost of the Mountains'?",
+        "option_a": "Red Panda",
+        "option_b": "Snow Leopard",
+        "option_c": "Clouded Leopard",
+        "option_d": "Musk Deer",
+        "correct_answer": "B",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "What is the main food of the Red Panda?",
+        "option_a": "Meat",
+        "option_b": "Bamboo",
+        "option_c": "Fish",
+        "option_d": "Fruits",
+        "correct_answer": "B",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "Which river is famous for Dolphins in Nepal?",
+        "option_a": "Koshi",
+        "option_b": "Karnali",
+        "option_c": "Bagmati",
+        "option_d": "Seti",
+        "correct_answer": "B",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Where is the Breeding Center for Elephants located?",
+        "option_a": "Sauraha, Chitwan",
+        "option_b": "Bardiya",
+        "option_c": "Koshitappu",
+        "option_d": "Kathmandu",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which is the smallest national park in Nepal?",
+        "option_a": "Rara National Park",
+        "option_b": "Khaptad National Park",
+        "option_c": "Shivapuri Nagarjun National Park",
+        "option_d": "Banke National Park",
+        "correct_answer": "A",
+        "difficulty_level": "medium"
+    },
+    {
+        "question_text": "Which wildlife reserve was recently upgraded to a National Park?",
+        "option_a": "Parsa",
+        "option_b": "Shuklaphanta",
+        "option_c": "Both Parsa and Shuklaphanta",
+        "option_d": "None",
+        "correct_answer": "C",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "What is the scientific name of the Rhododendron?",
+        "option_a": "Rhododendron arboreum",
+        "option_b": "Ficus religiosa",
+        "option_c": "Ocimum sanctum",
+        "option_d": "Azadirachta indica",
+        "correct_answer": "A",
+        "difficulty_level": "hard"
+    },
+    {
+        "question_text": "Which animal is protected in Blackbuck Conservation Area?",
+        "option_a": "Khrishnasarr (Blackbuck)",
+        "option_b": "Tiger",
+        "option_c": "Elephant",
+        "option_d": "Rhino",
+        "correct_answer": "A",
+        "difficulty_level": "easy"
+    },
+    {
+        "question_text": "How much of Nepal's land is covered by forests (approx)?",
+        "option_a": "25%",
+        "option_b": "35%",
+        "option_c": "45%",
+        "option_d": "55%",
+        "correct_answer": "C",
+        "difficulty_level": "medium"
+    }
+]
